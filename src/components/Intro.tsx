@@ -1,5 +1,6 @@
 import React from 'react'
 import OurImage from '../images/illustration-editor-desktop.svg'
+import bgImg from '../images/bg-pattern-intro-desktop.svg'
 
 const Intro = () => {
   return (
@@ -37,8 +38,10 @@ const introStyle:React.CSSProperties ={
   gap: '10rem'
 }
 const divStyle:React.CSSProperties = {
+  backgroundImage: `url(${bgImg})`,
   width: '50%',
-  marginLeft: '3rem'
+  marginLeft: '3rem',
+  
 }
 const imgStyle:React.CSSProperties = {
   width: '80%',
